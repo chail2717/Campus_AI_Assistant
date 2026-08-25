@@ -1,3 +1,8 @@
+
+<img width="2046" height="1188" alt="3ff183479548ac5169cf7f0d9d9fc131" src="https://github.com/user-attachments/assets/8607933c-c2fd-4836-aa3d-6da41f69c713" />
+
+
+
 # 🎓 校园智能问答助手
 
 基于大语言模型和RAG技术的校园知识库问答系统。
