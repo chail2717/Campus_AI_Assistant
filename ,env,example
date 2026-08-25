@@ -1,0 +1,3 @@
+DEEPSEEK_API_KEY=your_api_key
+
+MODEL_PATH=your_embedding_model_path
